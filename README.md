@@ -12,10 +12,32 @@ Optional but recommended: `jq`, `gron`
 
 ## Install
 
+### Global install (recommended)
+
 ```bash
 git clone <repo> cdp-monitor
 cd cdp-monitor
 npm install
+npm install -g .
+```
+
+After that, the `cdp-monitor` command is available anywhere:
+
+```bash
+cdp-monitor --target mplay --bodyFull
+```
+
+### Development (live reload)
+
+```bash
+npm link       # symlinks the repo — edits to index.js take effect immediately
+npm unlink     # to remove
+```
+
+### Without installing
+
+```bash
+node /path/to/cdp-monitor/index.js [options]
 ```
 
 ## Setup
