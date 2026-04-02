@@ -1,0 +1,15 @@
+{
+  "name": "cdp-monitor",
+  "version": "1.0.0",
+  "description": "CLI to monitor Chrome DevTools Protocol - network requests, responses, and console logs",
+  "main": "index.js",
+  "bin": {
+    "cdp-monitor": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chrome-remote-interface": "^0.33.2"
+  }
+}
